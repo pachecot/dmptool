@@ -15,7 +15,9 @@ var ioTypes = []string{"InfinityInput", "InfinityOutput"}
 
 var ioHeaders = []string{
 	"DeviceId", "Name", "Alias", "Channel", "Type",
-	"ElecType", "ElecScaleTop", "ElecScaleBot", "EngScaleTop", "EngScaleBot", "Conversion",
+	"ElecType", "Invert",
+	"ElecScaleTop", "ElecScaleBot", "EngScaleTop", "EngScaleBot",
+	"Conversion", "Description",
 }
 
 type ioHandler struct {

@@ -19,7 +19,7 @@ var pointTypes = []string{
 	"InfinityDateTime",
 }
 
-var pointHeaders = []string{"DeviceId", "Name", "Alias", "Type", "Value", "Setpoint"}
+var pointHeaders = []string{"DeviceId", "Name", "Alias", "Type", "Value", "Setpoint", "Description"}
 
 type pointsHandler struct {
 	dmp.EmptyHandler

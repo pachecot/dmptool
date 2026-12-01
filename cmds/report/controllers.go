@@ -12,10 +12,10 @@ import (
 )
 
 var controllerTypes = []string{
-	"InfinityInfinetController",
+	"InfinityInfinetCtlr",
 }
 
-var controllerHeaders = []string{"DeviceId", "Name", "Alias", "Port", "CtrlrType", "SerialNum", "VersionNum", "Description"}
+var controllerHeaders = []string{"DeviceId", "Name", "Alias", "Port", "CntrlType", "SerialNum", "VersionNum", "Location", "Description"}
 
 type controllerHandler struct {
 	dmp.EmptyHandler
